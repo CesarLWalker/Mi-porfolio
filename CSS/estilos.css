@@ -1,0 +1,63 @@
+/*
+*{
+    background-color: rgba(0, 0, 0, 0.885);
+    padding: auto;
+}*/
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    transition: background 0.3s, color 0.3s;
+}
+/*Modo claro por defecto*/
+body {
+    background-color: #ffffff;
+    color: #000000;
+}
+/*Modo oscuro*/
+body.dark-mode{
+    background-color: #121212;
+    color: #ffffff;
+}
+
+/*Estilos del botón*/
+.toggle-container {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+}
+
+button {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+h1,h2,h3{
+    color: rgba(255, 174, 0, 0.792);
+    text-align: center;
+    padding: auto;
+    margin: auto;
+}
+h4,h5{
+    color: white;
+}
+a{
+    margin: 10px;
+    color: rgb(0, 255, 128);
+    text-align: center;
+}
+a:hover{
+    color: yellow;
+}
+.container{
+    text-align: center;
+    margin: 20px;
+}
+img{
+    text-align: center;
+    color: aliceblue;
+    margin: 30px;
+}
+p{
+    color: rgb(205, 73, 50);
+}
